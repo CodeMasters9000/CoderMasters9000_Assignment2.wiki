@@ -1,4 +1,4 @@
-#Jacky
+# Jacky
 1. What was the most challenging part of this assignment?
 > Finding time to get together to do the project
 2. In your opinion what was the most valuable part of this assignment?
