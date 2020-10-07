@@ -1,2 +1,2 @@
 # second screenshot goes here!
-![](https://media.discordapp.net/attachments/758570109450059778/763227595487576094/unknown.png)
+![](https://raw.githubusercontent.com/CodeMasters9000/CoderMasters9000_Assignment2/y/Kanban%20board%20screenshot.png)
