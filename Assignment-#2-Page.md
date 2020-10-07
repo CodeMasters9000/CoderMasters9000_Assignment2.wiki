@@ -23,7 +23,7 @@ so basically understanding what each person is skilled in and how reliable they 
 
 # Reshma
 1. What was the most challenging part of this assignment?
-> Creating kanban Board and wiki.
+> Finding a meeting time that works for everyone.
 2. In your opinion what was the most valuable part of this assignment?
 > Learning new things in github.
 3. What about this assignment would you change for the next section?
